@@ -1,0 +1,14 @@
+.env
+*.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.npy
+*.parquet
+data/
+models/
+
+# session notes, not part of the project
+CLAUDE.md
+HANDOFF*.md
+*.zip

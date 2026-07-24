@@ -1,0 +1,20 @@
+{
+  "n_sessions": 1000,
+  "n_unique_users_in_conv": 500,
+  "avg_turns_per_session": 8.0,
+  "avg_user_utterance_words": 40.82725,
+  "median_user_utterance_words": 41.0,
+  "catalog_size": 54476,
+  "n_unique_tags": 164133,
+  "gt_in_catalog_rate": 1.0,
+  "n_unique_gt_tracks": 6761,
+  "user_profile_coverage": 1.0,
+  "sources": {
+    "conv_train_dev": "talkpl-ai/TalkPlayData-Challenge-Dataset",
+    "conv_blind_a": "talkpl-ai/TalkPlayData-Challenge-Blind-A",
+    "track_meta": "talkpl-ai/TalkPlayData-Challenge-Track-Metadata",
+    "user_meta": "talkpl-ai/TalkPlayData-Challenge-User-Metadata",
+    "track_emb": "talkpl-ai/TalkPlayData-Challenge-Track-Embeddings",
+    "user_emb": "talkpl-ai/TalkPlayData-Challenge-User-Embeddings"
+  }
+}

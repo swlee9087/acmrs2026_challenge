@@ -1,0 +1,16 @@
+# Python 3.10. Installed into a venv ("ring") on the lab server.
+torch==2.10.0            # +cu128 build
+transformers
+sentence-transformers
+vllm
+peft
+accelerate
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+rank-bm25
+tqdm
+openpyxl
+python-dotenv

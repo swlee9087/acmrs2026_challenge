@@ -1,0 +1,15 @@
+{
+  "best_alpha": 0.5,
+  "best_scores": {
+    "alpha": 0.5,
+    "beta": 1.0,
+    "channel": "hybrid",
+    "ndcg@1": 0.02,
+    "ndcg@10": 0.12163912228746704,
+    "ndcg@20": 0.16355455389339651,
+    "catalog_diversity": 0.02206476246420442,
+    "lexical_diversity": 0.0,
+    "total_catalog_size": 54476,
+    "ref_composite": 0.16144244670566857
+  }
+}

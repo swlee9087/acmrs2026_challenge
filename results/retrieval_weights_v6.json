@@ -1,0 +1,11 @@
+{
+  "weights": {
+    "metadata": 1,
+    "attributes": 0.5,
+    "lyrics": 0.5,
+    "cf": 1
+  },
+  "config": "text+cf",
+  "dev_ndcg@20": 0.07310628527255104,
+  "dev_rows": 400
+}

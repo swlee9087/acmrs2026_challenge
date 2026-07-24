@@ -1,0 +1,19 @@
+nohup: ignoring input
+2026-07-24 22:38:37.907848: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-07-24 22:38:37.964552: I tensorflow/core/platform/cpu_feature_guard.cc:210] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-07-24 22:38:39.244931: I tensorflow/core/util/port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+probing 400 dev turns | catalog=54476
+loading Qwen3-Embedding-0.6B ...
+
+query builder            nDCG@20   vs BM25=0.1181
+------------------------------------------------
+full_dialogue(v6)         0.0908  (beats v6 metadata 0.083)
+current_only              0.0823
+last1user+current         0.0846  (beats v6 metadata 0.083)
+current_x3+1ctx           0.0888  (beats v6 metadata 0.083)
+------------------------------------------------
+best: full_dialogue(v6) = 0.0908
+
+If 'current_only' or 'last1user+current' >> full_dialogue -> fix is query construction (no new models).
+If all stay ~0.08 -> dense text retrieval is capped here; BM25-hybrid needed to clear baseline.

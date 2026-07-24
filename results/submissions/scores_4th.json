@@ -1,0 +1,7 @@
+{
+  "ndcg@20": 0.2128046592263826,
+  "catalog_diversity": 0.03112319687280916,
+  "lexical_diversity": 0.22170361726954493,
+  "llm_judge_score": 1.5,
+  "composite_score": 0.16918501102742667
+}

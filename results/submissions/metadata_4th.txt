@@ -1,0 +1,4 @@
+elapsedTime: 42.09487056732178
+exitCode: 0
+ingestionElapsedTime: null
+ingestionExitCode: null
